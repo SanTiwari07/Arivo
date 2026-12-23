@@ -203,8 +203,8 @@ flowchart TD
 ### Step 1: Environment Setup
 ```bash
 # Clone the repository
-git clone https://github.com/SanTiwari07/Aviro.git
-cd Aviro
+git clone https://github.com/SanTiwari07/Arivo.git
+cd Arivo
 
 # Create and activate Python virtual environment
 python -m venv venv
